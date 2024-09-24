@@ -1,3 +1,17 @@
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.xml
+
+# MacOS
+.DS_Store/
+
 /spark-warehouse/
 /sparkSQLDemo.ipynb
+/hadoopinstallation
+/__pycache__
+/output
+/venv
 /ConnectionConfig.py
+/config.ini

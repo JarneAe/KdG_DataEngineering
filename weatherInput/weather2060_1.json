@@ -1,0 +1,38 @@
+{
+  "zipCode": 2060,
+  "coord": {
+    "lon": 10.99,
+    "lat": 44.34
+  },
+  "weather": [
+    {
+      "id": 802,
+      "main": "Clouds",
+      "description": "scattered clouds",
+      "icon": "03d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 302.15,
+    "feels_like": 303.15,
+    "temp_min": 301.00,
+    "temp_max": 303.00,
+    "pressure": 1014,
+    "humidity": 45,
+    "sea_level": 1014,
+    "grnd_level": 930
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 3.5,
+    "deg": 150,
+    "gust": 5.0
+  },
+  "clouds": {
+    "all": 25
+  },
+  "dt": 1661870592,
+  "sys": {
+    "type": 2,
+    "i

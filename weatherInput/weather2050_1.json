@@ -1,0 +1,47 @@
+{
+  "zipCode": 2050,
+  "coord": {
+    "lon": 10.99,
+    "lat": 44.34
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 305.15,
+    "feels_like": 306.15,
+    "temp_min": 304.00,
+    "temp_max": 306.50,
+    "pressure": 1015,
+    "humidity": 40,
+    "sea_level": 1015,
+    "grnd_level": 930
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 5.1,
+    "deg": 150,
+    "gust": 7.2
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1661870592,
+  "sys": {
+    "type": 2,
+    "id": 2075664,
+    "country": "BE",
+    "sunrise": 1661834187,
+    "sunset": 1661882248
+  },
+  "timezone": 7200,
+  "id": 3163859,
+  "name": "Antwerp",
+  "cod": 200
+}

@@ -1,0 +1,47 @@
+{
+  "zipCode": 2660,
+  "coord": {
+    "lon": 10.99,
+    "lat": 44.34
+  },
+  "weather": [
+    {
+      "id": 802,
+      "main": "Clouds",
+      "description": "partly cloudy",
+      "icon": "02d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 298.15,
+    "feels_like": 299.15,
+    "temp_min": 297.00,
+    "temp_max": 299.50,
+    "pressure": 1013,
+    "humidity": 55,
+    "sea_level": 1013,
+    "grnd_level": 930
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 4.0,
+    "deg": 180,
+    "gust": 6.0
+  },
+  "clouds": {
+    "all": 25
+  },
+  "dt": 1661870592,
+  "sys": {
+    "type": 2,
+    "id": 2075670,
+    "country": "BE",
+    "sunrise": 1661834187,
+    "sunset": 1661882248
+  },
+  "timezone": 7200,
+  "id": 3163865,
+  "name": "Antwerp",
+  "cod": 200
+}

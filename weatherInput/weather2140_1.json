@@ -1,0 +1,47 @@
+{
+  "zipCode": 2140,
+  "coord": {
+    "lon": 10.99,
+    "lat": 44.34
+  },
+  "weather": [
+    {
+      "id": 802,
+      "main": "Clouds",
+      "description": "scattered clouds",
+      "icon": "03d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 295.15,
+    "feels_like": 295.65,
+    "temp_min": 294.00,
+    "temp_max": 296.00,
+    "pressure": 1012,
+    "humidity": 60,
+    "sea_level": 1012,
+    "grnd_level": 930
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 3.0,
+    "deg": 180,
+    "gust": 4.5
+  },
+  "clouds": {
+    "all": 40
+  },
+  "dt": 1661870592,
+  "sys": {
+    "type": 2,
+    "id": 2075667,
+    "country": "BE",
+    "sunrise": 1661834187,
+    "sunset": 1661882248
+  },
+  "timezone": 7200,
+  "id": 3163862,
+  "name": "Antwerp",
+  "cod": 200
+}

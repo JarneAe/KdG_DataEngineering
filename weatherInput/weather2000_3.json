@@ -1,0 +1,50 @@
+{
+  "zipCode": 2000,
+  "coord": {
+    "lon": 10.99,
+    "lat": 44.34
+  },
+  "weather": [
+    {
+      "id": 501,
+      "main": "Rain",
+      "description": "light rain",
+      "icon": "10d"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 296.50,
+    "feels_like": 296.00,
+    "temp_min": 295.00,
+    "temp_max": 298.00,
+    "pressure": 1010,
+    "humidity": 80,
+    "sea_level": 1010,
+    "grnd_level": 928
+  },
+  "visibility": 8000,
+  "wind": {
+    "speed": 1.2,
+    "deg": 270,
+    "gust": 1.5
+  },
+  "rain": {
+    "1h": 2.0
+  },
+  "clouds": {
+    "all": 90
+  },
+  "dt": 1661870592,
+  "sys": {
+    "type": 2,
+    "id": 2075663,
+    "country": "BE",
+    "sunrise": 1661834187,
+    "sunset": 1661882248
+  },
+  "timezone": 7200,
+  "id": 3163858,
+  "name": "Antwerp",
+  "cod": 200
+}

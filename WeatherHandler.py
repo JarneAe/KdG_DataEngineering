@@ -41,6 +41,7 @@ def read_weather_data(file_path):
         return None, 'unknown'
 
 
+
 local_time, weather_category = read_weather_data('weatherInput/test.json')
 if local_time is not None:
     print(f"Weather at {local_time} was {weather_category}")

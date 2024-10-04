@@ -8,6 +8,7 @@ key_dict = {
     'unknown': 4
 }
 
+
 def get_weather_category(data):
     temp_celsius = data.get('main', {}).get('temp', 0) - 273.15
 
@@ -41,9 +42,7 @@ def read_weather_data(file_path):
         return None, 'unknown'
 
 
-
-local_time, weather_category = read_weather_data('weatherInput/test.json')
+local_time, weather_category = read_weather_data('weatherInput/weather2600_1.json')
 if local_time is not None:
     print(f"Weather at {local_time} was {weather_category}")
     print(f"The key value for {weather_category} is {key_dict[weather_category]}")
-

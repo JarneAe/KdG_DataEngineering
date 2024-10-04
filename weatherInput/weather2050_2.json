@@ -7,7 +7,7 @@
   "weather": [
     {
       "id": 601,
-      "main": "Snow",
+      "main": "Clouds",
       "description": "light snow",
       "icon": "13d"
     }

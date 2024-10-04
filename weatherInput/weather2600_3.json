@@ -7,8 +7,8 @@
   "weather": [
     {
       "id": 202,
-      "main": "Thunderstorm",
-      "description": "thunderstorm with rain",
+      "main": "Clouds",
+      "description": "clouds",
       "icon": "11d"
     }
   ],

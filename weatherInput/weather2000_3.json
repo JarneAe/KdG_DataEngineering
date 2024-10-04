@@ -7,7 +7,7 @@
   "weather": [
     {
       "id": 501,
-      "main": "Rain",
+      "main": "Clear",
       "description": "light rain",
       "icon": "10d"
     }

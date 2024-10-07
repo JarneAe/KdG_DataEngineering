@@ -1,5 +1,5 @@
-WeatherType
-unpleasant
-neutral
-pleasent
-unknown
+Weather_PK,WeatherType
+0,unpleasant
+1,neutral
+2,pleasent
+3,unknown

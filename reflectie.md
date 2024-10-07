@@ -21,6 +21,11 @@ Geen vragen
 
 ### Feedback
 
+- Weather sk maken
+- Extra tabel inladen bij feit tabel, om koppeling te maken met customer (subscription_id niet in dim_customer)
+- Left join vervangen door inner join want er moeten altijd FK's zijn
+- Onderhoudsritten uit de Fact halen
+
 # V2
 
 ## Pre coaching

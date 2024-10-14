@@ -17,6 +17,15 @@ class MetingEvent:
         self.type = random.choice(list(MeasurementType))
         self.value = self.generate_value_based_on_location_and_type()
 
+    def to_dict(self):
+        return {
+            'timestamp': self.timestamp.isoformat(),
+            'x': self.x,
+            'y': self.y,
+            'type': self.type.name,
+            'value': self.value
+        }
+
     def generate_value_based_on_location_and_type(self):
         conditions = [
             # Quadrant 1

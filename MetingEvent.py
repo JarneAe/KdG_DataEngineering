@@ -12,8 +12,8 @@ class MeasurementType(Enum):
 class MetingEvent:
     def __init__(self):
         self.timestamp = datetime.datetime.now() + datetime.timedelta(minutes=-random.randint(0, 5))
-        self.x = 4.35 + (random.random() * 0.1)
-        self.y = 51.2 + (random.random() * 0.1)
+        self.x = round(4.35 + random.uniform(0, 0.01), 7)
+        self.y = round(51.18 + random.uniform(0, 0.01), 7)
         self.type = random.choice(list(MeasurementType))
         self.value = self.generate_value_based_on_location_and_type()
 
@@ -29,21 +29,21 @@ class MetingEvent:
     def generate_value_based_on_location_and_type(self):
         conditions = [
             # Quadrant 1
-            [self.x < 4.4 and self.y < 51.25, MeasurementType.GELUID, 50.0, 10.0],
-            [self.x < 4.4 and self.y < 51.25, MeasurementType.FIJNSTOF, 20.0, 5.0],
-            [self.x < 4.4 and self.y < 51.25, MeasurementType.TEMPERATUUR, 15.0, 5.0],
+            [self.x < 4.355 and self.y < 51.185, MeasurementType.GELUID, 50.0, 10.0],
+            [self.x < 4.355 and self.y < 51.185, MeasurementType.FIJNSTOF, 20.0, 5.0],
+            [self.x < 4.355 and self.y < 51.185, MeasurementType.TEMPERATUUR, 15.0, 5.0],
             # Quadrant 2
-            [self.x >= 4.4 and self.y < 51.25, MeasurementType.GELUID, 60.0, 10.0],
-            [self.x >= 4.4 and self.y < 51.25, MeasurementType.FIJNSTOF, 25.0, 5.0],
-            [self.x >= 4.4 and self.y < 51.25, MeasurementType.TEMPERATUUR, 20.0, 5.0],
+            [self.x >= 4.355 and self.y < 51.185, MeasurementType.GELUID, 60.0, 10.0],
+            [self.x >= 4.355 and self.y < 51.185, MeasurementType.FIJNSTOF, 25.0, 5.0],
+            [self.x >= 4.355 and self.y < 51.185, MeasurementType.TEMPERATUUR, 20.0, 5.0],
             # Quadrant 3
-            [self.x < 4.4 and self.y >= 51.25, MeasurementType.GELUID, 55.0, 10.0],
-            [self.x < 4.4 and self.y >= 51.25, MeasurementType.FIJNSTOF, 22.0, 5.0],
-            [self.x < 4.4 and self.y >= 51.25, MeasurementType.TEMPERATUUR, 18.0, 5.0],
+            [self.x < 4.355 and self.y >= 51.185, MeasurementType.GELUID, 55.0, 10.0],
+            [self.x < 4.355 and self.y >= 51.185, MeasurementType.FIJNSTOF, 22.0, 5.0],
+            [self.x < 4.355 and self.y >= 51.185, MeasurementType.TEMPERATUUR, 18.0, 5.0],
             # Quadrant 4
-            [self.x >= 4.4 and self.y >= 51.25, MeasurementType.GELUID, 65.0, 10.0],
-            [self.x >= 4.4 and self.y >= 51.25, MeasurementType.FIJNSTOF, 30.0, 5.0],
-            [self.x >= 4.4 and self.y >= 51.25, MeasurementType.TEMPERATUUR, 25.0, 5.0]
+            [self.x >= 4.355 and self.y >= 51.185, MeasurementType.GELUID, 65.0, 10.0],
+            [self.x >= 4.355 and self.y >= 51.185, MeasurementType.FIJNSTOF, 30.0, 5.0],
+            [self.x >= 4.355 and self.y >= 51.185, MeasurementType.TEMPERATUUR, 25.0, 5.0]
         ]
 
         for condition in conditions:

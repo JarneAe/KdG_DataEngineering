@@ -19,7 +19,7 @@ class MetingEvent:
 
     def to_dict(self):
         return {
-            'timestamp': self.timestamp.isoformat(),
+            'timestamp': str(self.timestamp.strftime("%Y-%m-%dT%H:%M:%SZ")),  # Specific format
             'x': self.x,
             'y': self.y,
             'type': self.type.name,

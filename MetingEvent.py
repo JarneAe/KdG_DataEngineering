@@ -13,7 +13,7 @@ class MeasurementType(Enum):
 
 class MetingEvent:
     def __init__(self):
-        self.timestamp = str(datetime.datetime.now() + datetime.timedelta(minutes=-random.randint(0, 5)))
+        self.timestamp = str(datetime.datetime.now())
         self.x = round(4.35 + random.uniform(0, 0.01), 7)
         self.y = round(51.18 + random.uniform(0, 0.01), 7)
         self.type = random.choice(list(MeasurementType))

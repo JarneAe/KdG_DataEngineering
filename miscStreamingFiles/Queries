@@ -1,0 +1,52 @@
+// Without radius of 100 meters.
+
+GET /meting_data_index/_search
+{
+  "size": 0,
+  "aggs": {
+    "types": {
+      "terms": {
+        "field": "type.keyword",
+        "size": 3
+      },
+      "aggs": {
+        "average_value": {
+          "avg": {
+            "field": "value"
+          }
+        }
+      }
+    }
+  }
+}
+
+GET /meting_data_index/_search
+{
+  "size": 0,
+  "aggs": {
+    "location_buckets": {
+      "terms": {
+        "script": {
+          "source": "doc['x'].value.toString().substring(0, 6) + ',' + doc['y'].value.toString().substring(0, 6)",
+          "lang": "painless"
+        },
+        "size": 1000
+      },
+      "aggs": {
+        "types": {
+          "terms": {
+            "field": "type.keyword",
+            "size": 3
+          },
+          "aggs": {
+            "average_value": {
+              "avg": {
+                "field": "value"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

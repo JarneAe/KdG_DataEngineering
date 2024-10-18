@@ -9,9 +9,11 @@ class MeasurementType(Enum):
     TEMPERATUUR = 3
 
 
+
+
 class MetingEvent:
     def __init__(self):
-        self.timestamp = datetime.datetime.now() + datetime.timedelta(minutes=-random.randint(0, 5))
+        self.timestamp = str(datetime.datetime.now() + datetime.timedelta(minutes=-random.randint(0, 5)))
         self.x = round(4.35 + random.uniform(0, 0.01), 7)
         self.y = round(51.18 + random.uniform(0, 0.01), 7)
         self.type = random.choice(list(MeasurementType))
@@ -19,11 +21,11 @@ class MetingEvent:
 
     def to_dict(self):
         return {
-            'timestamp': str(self.timestamp.strftime("%Y-%m-%dT%H:%M:%SZ")),  # Specific format
+            'timestamp': self.timestamp,  # Specific format
             'x': self.x,
             'y': self.y,
             'type': self.type.name,
-            'value': self.value
+            'value': int(self.value)
         }
 
     def generate_value_based_on_location_and_type(self):

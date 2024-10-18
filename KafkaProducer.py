@@ -21,13 +21,15 @@ producer = KafkaProducer(
     value_serializer=lambda x: json.dumps(x).encode('utf-8'))
 
 while True:
-    message = MetingEvent()
-    print(f"Generated message: {message.__dict__}")
+    event = MetingEvent()
+    message_dict = event.to_dict()
+    print(f"Generated message: {message_dict}")
+
     try:
-        producer.send(topic, key=str(message.type), value=message.__dict__).get(timeout=10)  # Wait for acknowledgment
+        producer.send(topic, key=str(event.type.name), value=message_dict).get(timeout=10)  # Wait for acknowledgment
     except Exception as e:
         print(f"Error sending message: {e}")
 
     producer.flush()
-    print(f"Sent message: {message.__dict__}")
+    print(f"Sent message: {message_dict}")
     time.sleep(1)

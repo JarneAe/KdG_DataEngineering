@@ -25,7 +25,6 @@ GET /meting_data_index/_search
   }
 }
 
-
 GET /meting_data_index/_search
 {
   "size": 0,
@@ -34,23 +33,23 @@ GET /meting_data_index/_search
       "terms": {
         "script": {
           "source": """
+            // Create a composite key for location by rounding the x and y coordinates
             Math.round(doc['x'].value * 1000) / 1000.0 + ',' +
             Math.round(doc['y'].value * 1000) / 1000.0
           """,
-          "lang": "painless"
-        },
-        "size": 1000
+          "lang": "painless"  // Using Painless scripting language.
+        }
       },
       "aggs": {
         "types": {
           "terms": {
-            "field": "type.keyword",
-            "size": 3
+            "field": "type.keyword",  // Aggregating by the 'type' field.
+            "size": 3  // Limiting to the top 3 types.
           },
           "aggs": {
             "average_value": {
               "avg": {
-                "field": "value"
+                "field": "value"  // Calculating the average of the 'value' field.
               }
             }
           }

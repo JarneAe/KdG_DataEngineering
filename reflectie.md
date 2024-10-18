@@ -32,9 +32,18 @@ Geen vragen
 
 ### Status
 
+We hebben de datawarehousing, streaming en nosql afgerond. We hebben de feedback van de vorige coaching verwerkt en de notebooks aangepast.
+De samenwerking is vlot verlopen waardoor we snel vooruitgang boeken. De enige opmerking die we hebben is dat er meer info mocht gegeven worden over de setup van logstash en ElasticSearch.
+
 #### Progress per deel
 
+- Datawarehousing: 100%
+- Streaming: 100%
+- NoSQL: 100%
+
 ### Vragen
+
+Geen vragen
 
 ## Post coaching
 

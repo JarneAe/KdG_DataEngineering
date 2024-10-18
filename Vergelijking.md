@@ -16,8 +16,14 @@
 
 
 ## Voordelen van structured streaming
+- Real-time verwerking: Structured Streaming biedt de mogelijkheid om gegevens in real-time te verwerken, wat handig is voor toepassingen die snelle inzichten vereisen.
 
+- Schaalbaarheid: Spark is zeer schaalbaar en kan grote hoeveelheden gegevens verwerken door zijn gedistribueerde architectuur.
 
-
+- Complexe gegevensverwerking: Spark biedt uitgebreide mogelijkheden voor complexe transformaties en bewerkingen op streaming data.
 
 ## Nadelen van structured streaming
+
+- Beperkte visualisatiemogelijkheden: Spark Structured Streaming heeft geen ingebouwde visualisatietools zoals Kibana bij Elasticsearch.
+
+- Resource-intensief: Omdat Spark een gedistribueerde omgeving is, kan het veel rekenkracht en geheugen vereisen, vooral bij het verwerken van grote hoeveelheden data. Dit kan leiden tot hogere kosten voor hardware en cloud-resources, vergeleken met lichtere oplossingen zoals Logstash en Elasticsearch.

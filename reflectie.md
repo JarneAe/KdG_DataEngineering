@@ -48,3 +48,10 @@ Geen vragen
 ## Post coaching
 
 ### Feedback
+
+- host file aanpassen 
+
+- option voor uitlezen 3 partities
+
+- option aanpassen voor input stream voor parquet files
+ 

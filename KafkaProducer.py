@@ -11,7 +11,7 @@ print("Starting Kafka producer")
 broker_address = "kafka:9092"
 topic = "meting-data"
 num_partitions = len(
-    MeasurementType) + 1  # This is higher that the number of partitions in the topic because otherwise the partitioning will not work
+    MeasurementType) + 1  # This is higher than the number of partitions in the topic because otherwise the partitioning will not work
 
 
 def get_partition(key):

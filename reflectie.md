@@ -54,4 +54,25 @@ Geen vragen
 - option voor uitlezen 3 partities
 
 - option aanpassen voor input stream voor parquet files
- 
+
+ # V3
+
+## Pre coaching
+
+### Status
+
+We hebben de datawarehousing, streaming en nosql afgerond. We hebben de feedback van de vorige coaching verwerkt en de notebooks aangepast.
+
+#### Progress per deel
+
+- Datawarehousing: 100%
+- Streaming: 100%
+- NoSQL: 100%
+
+### Vragen
+
+Geen vragen
+
+## Post coaching
+
+### Feedback

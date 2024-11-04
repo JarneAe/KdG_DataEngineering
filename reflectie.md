@@ -55,7 +55,7 @@ Geen vragen
 
 - option aanpassen voor input stream voor parquet files
 
- # V3
+# V3
 
 ## Pre coaching
 
@@ -76,3 +76,5 @@ Geen vragen
 ## Post coaching
 
 ### Feedback
+
+- Alles is in orde
